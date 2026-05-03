@@ -1,11 +1,11 @@
-# 📱 Proyecto CRUD - Spring Boot + React Native
+#  Proyecto CRUD - Spring Boot + React Native
 
-## 👨‍🎓 Autor
-Nombre del estudiante: ______________________
+##  Autor
+Marlon Doany Hernández Palacios
 
 ---
 
-## 📌 Descripción del proyecto
+##  Descripción del proyecto
 
 Este proyecto es una aplicación cliente-servidor que integra un backend desarrollado en Spring Boot con una aplicación móvil desarrollada en React Native utilizando Expo.
 
@@ -13,7 +13,7 @@ La aplicación permite realizar operaciones CRUD (Crear, Leer, Actualizar y Elim
 
 ---
 
-## ⚙️ Tecnologías utilizadas
+##  Tecnologías utilizadas
 
 - Java + Spring Boot
 - Spring Data JPA
@@ -24,7 +24,7 @@ La aplicación permite realizar operaciones CRUD (Crear, Leer, Actualizar y Elim
 
 ---
 
-## 📦 Entidad utilizada
+##  Entidad utilizada
 
 **Producto**
 - id
@@ -33,7 +33,7 @@ La aplicación permite realizar operaciones CRUD (Crear, Leer, Actualizar y Elim
 
 ---
 
-## 🔗 Endpoints del backend
+##  Endpoints del backend
 
 - GET /productos → Listar productos
 - POST /productos → Crear producto
@@ -42,7 +42,7 @@ La aplicación permite realizar operaciones CRUD (Crear, Leer, Actualizar y Elim
 
 ---
 
-## 📱 Funcionalidades de la app móvil
+##  Funcionalidades de la app móvil
 
 - Listar productos desde la API
 - Crear nuevos productos
@@ -52,7 +52,7 @@ La aplicación permite realizar operaciones CRUD (Crear, Leer, Actualizar y Elim
 
 ---
 
-## 🌐 Conexión entre sistemas
+##  Conexión entre sistemas
 
 La aplicación móvil consume la API REST del backend Spring Boot utilizando la dirección IP local del servidor para permitir la comunicación entre dispositivos.
 
@@ -61,7 +61,7 @@ http://192.168.20.26:8080/productos
 
 ---
 
-## 📸 Evidencias
+##  Evidencias
 
 - Backend ejecutándose en Spring Boot
 - Pruebas en Postman (GET, POST, PUT, DELETE)
@@ -69,7 +69,7 @@ http://192.168.20.26:8080/productos
 
 ---
 
-## 🚀 Estado del proyecto
+##  Estado del proyecto
 
 ✔ CRUD completo funcionando  
 ✔ Conexión backend + frontend móvil  
